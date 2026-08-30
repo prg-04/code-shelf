@@ -42,8 +42,9 @@ export const metadata: Metadata = {
 
 const RootLayout = ({ children }: { children: ReactNode }) => {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
+        suppressHydrationWarning
         className={`${ibmPlexSans.className} ${bebasNeue.variable} antialiased`}>
         {children}
       </body>
